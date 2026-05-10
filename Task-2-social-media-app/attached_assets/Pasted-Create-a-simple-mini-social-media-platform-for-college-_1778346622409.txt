@@ -1,0 +1,212 @@
+Create a simple mini social media platform for college project submission.
+The website should look clean, modern, beginner-friendly, and easy to understand.
+
+Tech Stack
+
+Frontend:
+
+HTML
+CSS
+Vanilla JavaScript
+
+Backend:
+
+Express.js with Node.js
+
+Database:
+
+MongoDB
+Project Name
+
+“Mini SocialHub”
+
+Main Features
+1. User Authentication
+User registration page
+Login page
+Logout button
+Store users in MongoDB
+Password should be encrypted using bcrypt
+2. User Profile
+
+Each user profile should contain:
+
+Profile picture
+Username
+Bio
+Followers count
+Following count
+Number of posts
+3. Posts System
+
+Users can:
+
+Create posts
+Upload image URL
+Add caption
+Delete own post
+View all posts in feed
+
+Each post should display:
+
+Username
+Profile image
+Post image
+Caption
+Like button
+Comment button
+Date and time
+4. Comments System
+Users can add comments to posts
+Display all comments below post
+Store comments in database
+5. Like System
+Like and unlike posts
+Show total likes count
+6. Follow System
+Follow users
+Unfollow users
+Followers and following count should update dynamically
+Pages Required
+1. Login Page
+
+Simple centered login form with:
+
+Email
+Password
+Login button
+Link to register page
+2. Register Page
+
+Fields:
+
+Username
+Email
+Password
+Profile image URL
+3. Home Feed Page
+
+Contains:
+
+Navbar
+Create post section
+Feed of all posts
+Like/comment buttons
+4. Profile Page
+
+Displays:
+
+User details
+All user posts
+Followers/following counts
+UI Design Requirements
+Use modern responsive design
+White and blue theme
+Rounded cards
+Smooth hover effects
+Mobile responsive
+Clean navbar
+Backend API Requirements
+
+Create REST APIs for:
+
+Register user
+Login user
+Create post
+Get all posts
+Like post
+Comment on post
+Follow user
+Get profile
+
+Use:
+
+Express.js
+MongoDB
+Mongoose
+JWT authentication
+MongoDB Collections
+Users Collection
+
+Fields:
+
+username
+email
+password
+bio
+profilePic
+followers
+following
+Posts Collection
+
+Fields:
+
+userId
+image
+caption
+likes
+comments
+createdAt
+Comments Collection
+
+Fields:
+
+userId
+postId
+text
+createdAt
+Folder Structure
+
+social-media-app/
+│
+├── frontend/
+│ ├── index.html
+│ ├── login.html
+│ ├── register.html
+│ ├── profile.html
+│ ├── style.css
+│ └── script.js
+│
+├── backend/
+│ ├── server.js
+│ ├── models/
+│ ├── routes/
+│ ├── controllers/
+│ ├── middleware/
+│ └── config/
+│
+├── package.json
+└── README.md
+
+Additional Requirements
+Add sample dummy users and posts
+Add toast notifications
+Use localStorage for login session
+Include comments and code explanation
+Beginner-friendly code
+Keep project simple for college submission
+Add README with setup instructions
+Extra Features (Optional)
+Dark mode toggle
+Search users
+Edit profile
+Responsive sidebar
+Final Output Needed
+
+Generate:
+
+Full frontend code
+Full backend code
+MongoDB schemas
+REST APIs
+CSS styling
+README setup instructions
+Sample data
+Package installation commands
+
+Make sure the project runs correctly using:
+
+npm install
+npm start
+
+Use simple beginner-friendly code and avoid advanced architecture. The project should be easy to explain during viva/project review.
